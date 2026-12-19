@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Brain Twist</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+    }
+
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-switch button.active {
+      background: var(--card);
+      color: var(--accent);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+
+    .effective-date {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      color: #111827;
+    }
+
+    p {
+      margin: 0 0 12px 0;
+    }
+
+    ul {
+      margin: 0 0 14px 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .note {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .lang-section {
+      display: none;
+    }
+
+    .lang-section.active {
+      display: block;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 20px;
+      }
+      .header h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Brain Twist — Privacy Policy</h1>
+      <div class="lang-switch" role="tablist" aria-label="Language switcher">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+      </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="lang-en" class="lang-section active">
+      <p class="effective-date"><strong>Effective Date:</strong> December 19, 2026</p>
+
+      <p><strong>Brain Twist</strong> ("we," "our," or "us") is developed by <strong>[Your Name / Studio Name]</strong>. This Privacy Policy explains how we handle your information when you use the Brain Twist mobile application (the "App").</p>
+
+      <h2>1. Information We Collect</h2>
+      <p>Brain Twist is designed to be played without requiring an account or personal details.</p>
+      <ul>
+        <li><strong>Personal Information:</strong> We do <strong>not</strong> directly collect, store, or share your name, email address, phone number, or physical address.</li>
+        <li><strong>Device Sensors (Motion &amp; Orientation):</strong> Certain puzzles in Brain Twist require you to shake or turn your phone face down. Sensor data (such as accelerometer or gyroscope readings) is processed <strong>strictly locally on your device</strong> in real time to detect puzzle interactions. It is never recorded, stored, or transmitted to any server.</li>
+        <li><strong>Game Progress:</strong> Your completed levels and settings are saved locally on your device.</li>
+      </ul>
+
+      <h2>2. Third-Party Services &amp; Analytics</h2>
+      <p class="note">(Remove any item below that does not apply to your app.)</p>
+      <p>To keep the App running and improve gameplay, we may use trusted third-party services that may collect anonymized device information (such as device model, OS version, crash logs, or advertising identifiers):</p>
+      <ul>
+        <li><strong>Analytics / Crash Reporting:</strong> e.g., Firebase Analytics, Apple App Analytics.</li>
+        <li><strong>Advertising:</strong> e.g., Google AdMob (if the App displays ads). Please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s Privacy Policy</a> for how they handle ad data.</li>
+      </ul>
+
+      <h2>3. Children’s Privacy</h2>
+      <p>Brain Twist is intended for a general audience. We do not knowingly collect personally identifiable information from children under 13. If you believe a child has provided personal data through a third-party service integrated into the App, please contact us so we can take appropriate action.</p>
+
+      <h2>4. Data Security</h2>
+      <p>Because we do not operate user accounts or store personal data on our own servers, your game data remains under your control on your device.</p>
+
+      <h2>5. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
+
+      <h2>6. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at:<br />
+      <strong>Email:</strong> <a href="mailto:your@email.com">[your@email.com]</a></p>
+    </div>
+
+    <!-- VIETNAMESE -->
+    <div id="lang-vi" class="lang-section">
+      <p class="effective-date"><strong>Ngày có hiệu lực:</strong> 19/12/2026</p>
+
+      <p>Ứng dụng <strong>Brain Twist</strong> được phát triển bởi <strong>[Tên của bạn / Studio]</strong>. Chính sách bảo mật này giải thích cách chúng tôi xử lý thông tin khi bạn sử dụng ứng dụng.</p>
+
+      <h2>1. Thông tin chúng tôi thu thập</h2>
+      <p>Brain Twist không yêu cầu tạo tài khoản hay cung cấp thông tin cá nhân để chơi.</p>
+      <ul>
+        <li><strong>Thông tin cá nhân:</strong> Chúng tôi <strong>không</strong> trực tiếp thu thập, lưu trữ hay chia sẻ tên, email, số điện thoại hoặc địa chỉ của bạn.</li>
+        <li><strong>Cảm biến thiết bị (Chuyển động &amp; Hướng):</strong> Một số câu đố trong game yêu cầu bạn lắc máy hoặc úp ngược điện thoại. Dữ liệu cảm biến (như gia tốc kế, con quay hồi chuyển) chỉ được <strong>xử lý cục bộ ngay trên thiết bị của bạn</strong> để nhận diện thao tác giải đố, hoàn toàn không bị ghi lại hay gửi lên máy chủ nào.</li>
+        <li><strong>Tiến trình chơi:</strong> Các màn chơi đã vượt qua và cài đặt được lưu trữ trực tiếp trên thiết bị của bạn.</li>
+      </ul>
+
+      <h2>2. Dịch vụ bên thứ ba</h2>
+      <p class="note">(Xóa bớt mục nào không có trong app của bạn.)</p>
+      <p>Để duy trì và cải thiện ứng dụng, Brain Twist có thể tích hợp các dịch vụ từ bên thứ ba (có thể thu thập dữ liệu ẩn danh như dòng máy, phiên bản hệ điều hành, báo cáo lỗi hoặc mã quảng cáo):</p>
+      <ul>
+        <li><strong>Phân tích &amp; Báo cáo lỗi:</strong> Ví dụ: Firebase Analytics, Apple App Analytics.</li>
+        <li><strong>Quảng cáo:</strong> Ví dụ: Google AdMob (nếu ứng dụng có hiển thị quảng cáo). Bạn có thể tham khảo <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>.</li>
+      </ul>
+
+      <h2>3. Quyền riêng tư của trẻ em</h2>
+      <p>Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em dưới 13 tuổi. Nếu bạn phát hiện trẻ em đã cung cấp dữ liệu cá nhân thông qua dịch vụ bên thứ ba trong ứng dụng, vui lòng liên hệ với chúng tôi để được hỗ trợ.</p>
+
+      <h2>4. Bảo mật dữ liệu</h2>
+      <p>Do ứng dụng không vận hành hệ thống tài khoản người dùng và không lưu trữ dữ liệu cá nhân trên máy chủ riêng, dữ liệu trò chơi luôn nằm trong tầm kiểm soát ngay trên thiết bị của bạn.</p>
+
+      <h2>5. Thay đổi chính sách</h2>
+      <p>Chúng tôi có thể cập nhật Chính sách bảo mật này theo thời gian. Mọi thay đổi sẽ được đăng tải tại trang này kèm theo ngày có hiệu lực mới.</p>
+
+      <h2>6. Liên hệ</h2>
+      <p>Nếu bạn có bất kỳ câu hỏi nào về Chính sách bảo mật này, vui lòng liên hệ:<br />
+      <strong>Email:</strong> <a href="mailto:your@email.com">[your@email.com]</a></p>
+    </div>
+
+    <footer>
+      &copy; 2026 Brain Twist. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('lang-en').classList.toggle('active', lang === 'en');
+      document.getElementById('lang-vi').classList.toggle('active', lang === 'vi');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
