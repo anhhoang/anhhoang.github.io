@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Echoly / Meeting Recorder</title>
+  <style>
+    :root {
+      --primary: #6366f1;
+      --primary-dark: #4f46e5;
+      --bg: #f8f9ff;
+      --card: #ffffff;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --badge-bg: #eef2ff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f0f13;
+        --card: #18181f;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border: #2e2e3a;
+        --badge-bg: #1e1b4b;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--badge-bg);
+      color: var(--primary);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem 2.25rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+    }
+
+    h2:first-of-type {
+      margin-top: 0;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-top: 1.25rem;
+      margin-bottom: 0.4rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      margin: 0.5rem 0 1.25rem 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    .highlight-box {
+      background-color: var(--badge-bg);
+      border-left: 4px solid var(--primary);
+      padding: 1rem 1.25rem;
+      border-radius: 0 8px 8px 0;
+      margin: 1.25rem 0;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0;
+      font-size: 0.95rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0 1.5rem;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.75rem;
+      border: 1px solid var(--border);
+    }
+
+    th {
+      background-color: var(--badge-bg);
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      background-color: var(--badge-bg);
+      color: var(--primary-dark);
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 1.5rem 1.25rem;
+      }
+      h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Privacy Policy</div>
+      <h1>Meeting Recorder</h1>
+      <p class="subtitle">Last updated: December 21, 2026 &nbsp;|&nbsp; Version 1.0.0</p>
+    </header>
+
+    <main class="card">
+      <h2>1. Introduction</h2>
+      <p>
+        Thank you for choosing <strong>Meeting Recorder</strong> ("we," "our," or "the App"). We respect your privacy and are committed to protecting your personal data. This Privacy Policy explains how the App collects, uses, stores, and shares information when you use our iOS application.
+      </p>
+      <div class="highlight-box">
+        <p><strong>Privacy-First Design:</strong> We do <strong>not</strong> operate any backend servers, do <strong>not</strong> require user accounts, do <strong>not</strong> track you for advertising, and do <strong>not</strong> sell your data. Your recordings, transcripts, and translations stay on your device unless you explicitly choose to enable Online Mode with your own OpenAI API key.</p>
+      </div>
+
+      <h2>2. Permissions We Request</h2>
+      <p>To provide its core features, the App requests the following iOS permissions:</p>
+      <ul>
+        <li><strong>Microphone Access (<code>NSMicrophoneUsageDescription</code>):</strong> Required to record audio during meetings in both Offline and Online modes.</li>
+        <li><strong>Speech Recognition (<code>NSSpeechRecognitionUsageDescription</code>):</strong> Required to transcribe spoken audio into text in real time when using Offline Mode.</li>
+        <li><strong>Background Audio (<code>UIBackgroundModes</code>):</strong> Allows ongoing recording and translation sessions to continue reliably if you switch apps or lock your screen.</li>
+      </ul>
+
+      <h2>3. How Data Is Processed (Two Modes)</h2>
+      <p>The App operates in two modes depending on whether you configure your own OpenAI API key in <strong>Settings</strong>:</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Mode</th>
+            <th>Condition</th>
+            <th>Where Data Is Processed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Offline Mode</strong></td>
+            <td>No OpenAI API key configured</td>
+            <td>On your device via Apple Speech Recognition &amp; Google ML Kit on-device translation models (~30MB download). Note: Apple Speech Recognition may use Apple servers for enhanced punctuation unless restricted by your iOS settings.</td>
+          </tr>
+          <tr>
+            <td><strong>Online Mode</strong></td>
+            <td>You enter your own OpenAI API key</td>
+            <td>Audio files (<code>.m4a</code>) are sent directly from your device to OpenAI's API (<code>whisper-1</code>) for transcription, and text is sent to OpenAI (<code>gpt-4o-mini</code>) for translation.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>3.1 Offline Mode (On-Device)</h3>
+      <ul>
+        <li>Real-time speech-to-text is performed using iOS Speech Recognition (<code>speech_to_text</code>).</li>
+        <li>Translation is performed locally on your device using Google ML Kit Translation. Once the language model is downloaded, translation requires no internet connection.</li>
+        <li>Text-to-Speech (TTS) playback is performed locally on your device using iOS built-in speech synthesis.</li>
+      </ul>
+
+      <h3>3.2 Online Mode (Bring Your Own OpenAI API Key)</h3>
+      <ul>
+        <li>If you choose to enter an OpenAI API key, the key is stored locally on your device using <code>SharedPreferences</code> (iOS <code>UserDefaults</code>) and is never sent to us or any third party other than OpenAI.</li>
+        <li>Audio recordings and transcripts are transmitted over HTTPS directly from your device to OpenAI's servers for processing under your own API account.</li>
+        <li>Please review <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener noreferrer">OpenAI's Privacy Policy</a> and API Data Usage Policy for details on how OpenAI handles API data.</li>
+      </ul>
+
+      <h2>4. Local Data Storage &amp; Retention</h2>
+      <p>All meeting data created by the App is stored strictly inside the App's sandboxed <code>Documents</code> directory on your iPhone:</p>
+      <ul>
+        <li><strong>Session History (<code>sessions.json</code>):</strong> Contains meeting timestamps, durations, English transcripts, translated text, and target language settings.</li>
+        <li><strong>Audio Files (<code>recording_*.m4a</code>):</strong> Created only in Online Mode for transcription purposes.</li>
+        <li><strong>App Settings:</strong> Your preferred target language, auto-translate toggle, and optional OpenAI API key.</li>
+      </ul>
+      <p>
+        <strong>Deleting Your Data:</strong> You can delete individual meetings anytime by swiping left on a session in the <strong>History</strong> screen. Uninstalling the App from your device permanently deletes all locally stored audio files, transcripts, translations, and settings.
+      </p>
+
+      <h2>5. Sharing &amp; Exporting Data</h2>
+      <p>
+        The App allows you to export meeting transcripts and translations as a plain text (<code>.txt</code>) file via the standard iOS Share Sheet (e.g., AirDrop, Messages, Mail, Files). We have no access to the files you export or the recipients you choose.
+      </p>
+
+      <h2>6. Third-Party Services &amp; Analytics</h2>
+      <ul>
+        <li><strong>No Ads or Trackers:</strong> The App contains no third-party advertising SDKs, analytics trackers, or cross-app tracking.</li>
+        <li><strong>Google ML Kit:</strong> Used solely for downloading and running on-device translation models in Offline Mode.</li>
+        <li><strong>OpenAI API:</strong> Used <em>only</em> if you manually provide your own API key in Settings.</li>
+        <li><strong>Google Fonts:</strong> Used for displaying the <em>Inter</em> font family in the user interface.</li>
+      </ul>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        The App is not intended for children under the age of 13. We do not knowingly collect personal information from children.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect changes in the App or legal requirements. Any updates will be posted on this page with an updated "Last updated" date.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions or concerns about this Privacy Policy or how the App handles your data, please contact us at:
+      </p>
+      <ul>
+        <li><strong>Developer / Company:</strong> Hoang Le Anh</li>
+        <li><strong>Email:</strong> <a href="mailto:anhhoang1201@gmail.com">anhhoang1201@gmail.com</a></li>
+      </ul>
+    </main>
+
+    <footer>
+      &copy; 2026 Hoang Le Anh. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
